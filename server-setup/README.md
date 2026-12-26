@@ -147,6 +147,10 @@ One question I had was whether I could turn off the server and still keep SSH av
 
 For everyday use, I only need `exit`. I have not configured or tested remote power-on for this laptop.
 
+## Networking follow-up
+
+[Home networking: following one TCP connection](networking.md) records my route checks, socket experiment, and what changes when a packet crosses one or two NAT gateways.
+
 ## What I want to learn next
 
 The server is reachable over my home network. Before changing the SSH configuration, I want to understand the path between the two laptops.
