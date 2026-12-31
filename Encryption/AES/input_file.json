@@ -1,0 +1,31 @@
+{
+  "user": {
+    "id": 101,
+    "name": "Salman Shaikh",
+    "role": "Data Engineer",
+    "email": "salmanshaikh@usf.edu",
+    "skills": [
+      "Python",
+      "SQL",
+      "Spark",
+      "GCP",
+      "Azure"
+    ]
+  },
+  "project": {
+    "name": "Real-Time Streaming Analytics",
+    "status": "active",
+    "start_date": "2025-01-01",
+    "technologies": [
+      "Apache Beam",
+      "Dataflow",
+      "Pub/Sub",
+      "BigQuery"
+    ]
+  },
+  "settings": {
+    "environment": "dev",
+    "logging": true,
+    "version": "1.0.0"
+  }
+}
